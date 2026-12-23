@@ -30,3 +30,4 @@ India AirWatch aims to demonstrate how data science can be used to better unders
 
 **Note:** Predictions and hotspot classifications depend on the quality, coverage, and availability of the underlying datasets. The project is intended for analytical and educational purposes and does not replace official air quality advisories.
 Air quality is a concerning issue in festivals like Diwali and cities which have a lot of traffic.
+The data is correctly studied and analysed properly.
